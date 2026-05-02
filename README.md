@@ -1,0 +1,1 @@
+Its a flappy birds copy. And nothing much. I just made it for learning. Its bad but its my first game and i like it. It has no AI, but I used a tutorial to help me learn Unity: https://www.youtube.com/watch?v=XtQMytORBmM&t=2541s.
